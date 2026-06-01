@@ -74,7 +74,18 @@
 
 ---
 
-## 🏆 Work Experience  
+## 🏆 Work Experience
+
+**Founder & Managing Director**  
+**Nexifai & ScaleUp Foundation** – [UK-Based / Remote / Karachi, Pakistan]  
+**[2025 - Present]**
+- **Corporate & Educational Leadership:** Founded Nexifai, a UK-based organization, and successfully launched its educational franchise, ScaleUp Foundation, to provide global-standard digital skills.
+- **Certification Authority:** Overseeing the strategic alliance where ScaleUp Foundation graduates receive verified professional certificates under the direct supervision and global authorization of Nexifai (UK).
+- **Curriculum Design:** Designing comprehensive, market-driven training programs covering the Microsoft Office Suite, Graphic Design, and Advanced AI-Powered Video Editing.
+- **Portfolio Building:** Spearheaded the "Learning in Public" initiative, mentoring students to document their learning journeys online, helping them build competitive, job-ready professional portfolios.
+- **Operations & Budgeting:** Allocating resources, managing institutional budgets, and collaborating with cross-functional teams including audio engineers, cinematographers, and digital content creators.
+
+---
 **Account's Manager**  
 **[Distinguished Sponge Trading Est]** – [AL Qasim, Saudi Arabia]  
 
